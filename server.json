@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.parlacall/parlacall",
+  "title": "Parlacall Phone Calls",
+  "description": "Start calls abroad from ChatGPT or Claude: check the rate, open the call prefilled, press Call.",
+  "websiteUrl": "https://parlacall.com/mcp",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://parlacall.com/api/mcp"
+    }
+  ]
+}
